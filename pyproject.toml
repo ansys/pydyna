@@ -60,7 +60,7 @@ tests = [
     "pytest-cov==7.1.0",
     "joblib==1.6.0",
     "pandas==2.3.3",
-    "pytest-xdist==3.8.0",
+    "pytest-xdist==3.9.0",
     "ipython==8.39.0",
     "pyvista==0.49.3",
 ]
