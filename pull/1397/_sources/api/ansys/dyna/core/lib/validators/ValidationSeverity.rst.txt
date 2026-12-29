@@ -1,0 +1,93 @@
+
+
+
+
+
+
+:class:`ValidationSeverity`
+===========================
+
+
+.. py:class:: ansys.dyna.core.lib.validators.ValidationSeverity
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Severity levels for validation rules.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ValidationSeverity
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~ERROR`
+            - 
+          * - :py:attr:`~WARNING`
+            - 
+          * - :py:attr:`~INFO`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.validators import ValidationSeverity
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: ERROR
+   :value: 'error'
+
+
+.. py:attribute:: WARNING
+   :value: 'warning'
+
+
+.. py:attribute:: INFO
+   :value: 'info'
+
+
+
+
+
+

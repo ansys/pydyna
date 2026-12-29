@@ -1,0 +1,80 @@
+
+
+
+
+
+
+The ``card.py`` module
+======================
+
+.. py:module:: ansys.dyna.core.lib.card
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: card
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.card.Card`
+            - A Card represents a single line of data in a keyword.
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> Card</api/ansys/dyna/core/lib/card/Card>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Module for card handling.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

@@ -1,0 +1,275 @@
+
+
+
+
+
+
+:class:`FormatSpec`
+===================
+
+
+.. py:class:: ansys.dyna.core.lib.kwd_line_formatter.FormatSpec(items: Tuple[Tuple[int, int, type], ...], _precomputed_hash: Optional[int] = None)
+
+   
+   Immutable, hashable specification for parsing fixed-width data lines.
+
+   This class wraps the format specification (list of offset, width, type tuples)
+   and caches computed properties like expanded spec and dataclass detection.
+
+   Using a class instead of raw tuples allows functools.lru_cache to work
+   efficiently on functions that take specs as arguments.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+
+
+
+.. py:currentmodule:: FormatSpec
+
+Overview
+--------
+
+.. tab-set::
+
+
+   .. tab-item:: Constructors
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~from_list`
+            - Create FormatSpec from a list of (offset, width, type) tuples.
+          * - :py:attr:`~from_fields`
+            - Create FormatSpec from a list of Field objects.
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~contract_data`
+            - Contract expanded data back, packing dataclass fields into instances.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~expanded`
+            - Get expanded spec, unpacking any dataclass fields.
+          * - :py:attr:`~has_dataclass`
+            - Check if any field type is a dataclass.
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~__slots__`
+            - 
+
+
+
+   .. tab-item:: Special methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~__hash__`
+            - 
+          * - :py:attr:`~__eq__`
+            - 
+          * - :py:attr:`~__iter__`
+            - 
+          * - :py:attr:`~__len__`
+            - 
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.kwd_line_formatter import FormatSpec
+
+Property detail
+---------------
+
+.. py:property:: expanded
+   :type: Tuple
+
+
+   
+   Get expanded spec, unpacking any dataclass fields.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: has_dataclass
+   :type: bool
+
+
+   
+   Check if any field type is a dataclass.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: __slots__
+   :value: ('_items', '_hash', '_expanded', '_has_dataclass')
+
+
+
+
+Method detail
+-------------
+
+.. py:method:: from_list(spec_list: List[tuple]) -> FormatSpec
+   :classmethod:
+
+
+   
+   Create FormatSpec from a list of (offset, width, type) tuples.
+
+   Results are cached by hash to avoid creating duplicate FormatSpec objects.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: from_fields(fields) -> FormatSpec
+   :classmethod:
+
+
+   
+   Create FormatSpec from a list of Field objects.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: __hash__() -> int
+
+.. py:method:: __eq__(other) -> bool
+
+.. py:method:: __iter__()
+
+.. py:method:: __len__() -> int
+
+.. py:method:: contract_data(data: List) -> Tuple
+
+   
+   Contract expanded data back, packing dataclass fields into instances.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

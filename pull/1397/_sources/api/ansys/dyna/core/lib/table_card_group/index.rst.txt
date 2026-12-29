@@ -1,0 +1,84 @@
+
+
+
+
+
+
+The ``table_card_group.py`` module
+==================================
+
+.. py:module:: ansys.dyna.core.lib.table_card_group
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: table_card_group
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.table_card_group.TableCardGroup`
+            - Abstract base class for all the implementations of keyword cards.
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> TableCardGroup</api/ansys/dyna/core/lib/table_card_group/TableCardGroup>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Module for handling groups of table cards.
+
+Each row of a group is written as one data line per sub-card, sub-card by sub-card.
+A sub-card can be switched off for the whole group (``card_active_funcs``), or for
+individual rows (``row_conditions``).
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

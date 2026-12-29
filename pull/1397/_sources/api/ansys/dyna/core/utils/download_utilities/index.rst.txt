@@ -1,0 +1,83 @@
+
+
+
+
+
+
+The ``download_utilities.py`` module
+====================================
+
+.. py:module:: ansys.dyna.core.utils.download_utilities
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+.. py:currentmodule:: download_utilities
+.. tab-set::
+
+
+
+
+
+
+
+
+
+    .. tab-item:: Constants
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~USER_DATA_PATH`
+            - 
+
+
+          * - :py:obj:`~EXAMPLES_PATH`
+            - 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Module provides example download utilities backed by ``ansys-tools-common``.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+Module detail
+-------------
+
+.. py:data:: USER_DATA_PATH
+
+.. py:data:: EXAMPLES_PATH
+
+
+

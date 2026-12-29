@@ -1,0 +1,160 @@
+
+
+
+
+
+
+The ``errors.py`` module
+========================
+
+.. py:module:: ansys.dyna.core.utils.errors
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+.. py:currentmodule:: errors
+.. tab-set::
+
+
+
+
+
+
+    .. tab-item:: Exceptions
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.utils.errors.VersionError`
+            - Provides the error raised when the kwserver is invalid.
+
+
+          * - :py:obj:`~ansys.dyna.core.utils.errors.PydynaRuntimeError`
+            - Provides the error raised when PyDYNA passes an error.
+
+
+          * - :py:obj:`~ansys.dyna.core.utils.errors.PydynaInvalidRoutineError`
+            - Provides the error raised when MAPDL is in the wrong routine.
+
+
+          * - :py:obj:`~ansys.dyna.core.utils.errors.LockFileExceptionError`
+            - Provides the error raised when the lockfile has not been removed.
+
+
+          * - :py:obj:`~ansys.dyna.core.utils.errors.ValidationError`
+            - Base class for validation errors in PyDYNA.
+
+
+          * - :py:obj:`~ansys.dyna.core.utils.errors.RequiredFieldError`
+            - Error raised when a required field is missing or None.
+
+
+          * - :py:obj:`~ansys.dyna.core.utils.errors.DuplicateIDError`
+            - Error raised when duplicate IDs are found.
+
+
+          * - :py:obj:`~ansys.dyna.core.utils.errors.DuplicateKeywordError`
+            - Error raised when a globally unique keyword appears more than once.
+
+
+
+
+
+    .. tab-item:: Constants
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~SIGINT_TRACKER`
+            - 
+
+
+          * - :py:obj:`~LOCKFILE_MSG`
+            - 
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-md-lightning_bolt"></span> VersionError</api/ansys/dyna/core/utils/errors/VersionError>
+    <span class="nf nf-md-lightning_bolt"></span> PydynaRuntimeError</api/ansys/dyna/core/utils/errors/PydynaRuntimeError>
+    <span class="nf nf-md-lightning_bolt"></span> PydynaInvalidRoutineError</api/ansys/dyna/core/utils/errors/PydynaInvalidRoutineError>
+    <span class="nf nf-md-lightning_bolt"></span> LockFileExceptionError</api/ansys/dyna/core/utils/errors/LockFileExceptionError>
+    <span class="nf nf-md-lightning_bolt"></span> ValidationError</api/ansys/dyna/core/utils/errors/ValidationError>
+    <span class="nf nf-md-lightning_bolt"></span> RequiredFieldError</api/ansys/dyna/core/utils/errors/RequiredFieldError>
+    <span class="nf nf-md-lightning_bolt"></span> DuplicateIDError</api/ansys/dyna/core/utils/errors/DuplicateIDError>
+    <span class="nf nf-md-lightning_bolt"></span> DuplicateKeywordError</api/ansys/dyna/core/utils/errors/DuplicateKeywordError>
+
+
+
+
+
+
+
+Description
+-----------
+
+Module containing PyDYNA-specific errors.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+Module detail
+-------------
+
+.. py:data:: SIGINT_TRACKER
+   :value: []
+
+
+.. py:data:: LOCKFILE_MSG
+   :value: Multiline-String
+
+   .. raw:: html
+
+      <details><summary>Show Value</summary>
+
+   .. code-block:: python
+
+      """
+      Either another Ansys job with the same job name is already running in this
+      directory or the lock file has not been deleted from an abnormally
+      terminated Ansys run.
+      
+      Disable this check by passing ``override=True``
+      
+      """
+
+   .. raw:: html
+
+      </details>
+
+
+
+
+

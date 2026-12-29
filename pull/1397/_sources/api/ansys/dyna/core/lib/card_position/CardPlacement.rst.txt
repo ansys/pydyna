@@ -1,0 +1,93 @@
+
+
+
+
+
+
+:class:`CardPlacement`
+======================
+
+
+.. py:class:: ansys.dyna.core.lib.card_position.CardPlacement
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Placement of an option card set relative to the keyword's main cards.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: CardPlacement
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~PRE`
+            - 
+          * - :py:attr:`~MAIN`
+            - 
+          * - :py:attr:`~POST`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.card_position import CardPlacement
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: PRE
+   :value: 'pre'
+
+
+.. py:attribute:: MAIN
+   :value: 'main'
+
+
+.. py:attribute:: POST
+   :value: 'post'
+
+
+
+
+
+

@@ -1,0 +1,79 @@
+
+
+
+
+
+
+:class:`RequiredFieldError`
+===========================
+
+
+.. py:exception:: ansys.dyna.core.utils.errors.RequiredFieldError(keyword, field_name)
+
+   Bases: :py:obj:`ValidationError`
+
+
+   
+   Error raised when a required field is missing or None.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: RequiredFieldError
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~field_name`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.utils.errors import RequiredFieldError
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: field_name
+
+
+
+
+

@@ -1,0 +1,133 @@
+
+
+
+
+
+
+The ``table_card.py`` module
+============================
+
+.. py:module:: ansys.dyna.core.lib.table_card
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: table_card
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.table_card.TableCard`
+            - A Card represents a single line of data in a keyword.
+
+
+
+
+
+    .. tab-item:: Functions
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~try_initialize_table`
+            - Card is a TableCard or a TableCardGroup
+
+
+
+
+    .. tab-item:: Constants
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~CHECK_TYPE`
+            - 
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> TableCard</api/ansys/dyna/core/lib/table_card/TableCard>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Module for handling table cards.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+Module detail
+-------------
+
+.. py:function:: try_initialize_table(card, name: str, **kwargs)
+
+   
+   Card is a TableCard or a TableCardGroup
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:data:: CHECK_TYPE
+   :value: True
+
+
+
+

@@ -1,0 +1,119 @@
+
+
+
+
+
+
+The ``mixins`` package
+==========================
+
+.. py:module:: ansys.dyna.core.lib.mixins
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: mixins
+.. tab-set::
+
+
+    .. tab-item:: Submodules
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.mixins.curve_plotting`
+            - Mixin providing curve plotting functionality for DefineCurve classes.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.mixins.section_tshell_validation`
+            - Mixin providing validation for SECTION_TSHELL keywords.
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.mixins.CurvePlottingMixin`
+            - Mixin that provides plotting capabilities for DefineCurve classes.
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-fa-file"></span> curve_plotting</api/ansys/dyna/core/lib/mixins/curve_plotting/index>
+    <span class="nf nf-fa-file"></span> section_tshell_validation</api/ansys/dyna/core/lib/mixins/section_tshell_validation/index>
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> CurvePlottingMixin</api/ansys/dyna/core/lib/mixins/CurvePlottingMixin>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+Mixins for extending keyword functionality.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

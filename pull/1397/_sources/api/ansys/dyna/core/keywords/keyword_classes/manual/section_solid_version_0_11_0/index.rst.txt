@@ -1,0 +1,80 @@
+
+
+
+
+
+
+The ``section_solid_version_0_11_0.py`` module
+==============================================
+
+.. py:module:: ansys.dyna.core.keywords.keyword_classes.manual.section_solid_version_0_11_0
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: section_solid_version_0_11_0
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.keywords.keyword_classes.manual.section_solid_version_0_11_0.SectionSolidLegacy`
+            - Legacy DYNA SECTION_SOLID keyword (pydyna 0.11.0 API).
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> SectionSolidLegacy</api/ansys/dyna/core/keywords/keyword_classes/manual/section_solid_version_0_11_0/SectionSolidLegacy>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Legacy SectionSolid implementation preserved from pydyna 0.11.0.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

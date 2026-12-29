@@ -1,0 +1,132 @@
+
+
+
+
+
+
+:class:`KeywordValidator`
+=========================
+
+
+.. py:class:: ansys.dyna.core.lib.validators.KeywordValidator(severity: ValidationSeverity = ValidationSeverity.ERROR)
+
+   Bases: :py:obj:`Validator`
+
+
+   
+   Validator that calls _is_valid() on all keywords.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: KeywordValidator
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~get_name`
+            - Get the name of this validator.
+          * - :py:attr:`~validate`
+            - Validate all keywords using their _is_valid() method.
+
+
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.validators import KeywordValidator
+
+
+
+Method detail
+-------------
+
+.. py:method:: get_name() -> str
+
+   
+   Get the name of this validator.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: validate(deck: ansys.dyna.core.lib.deck.Deck, result: ValidationResult) -> None
+
+   
+   Validate all keywords using their _is_valid() method.
+
+
+   :Parameters:
+
+       **deck** : :obj:`Deck`
+           The deck to validate.
+
+       **result** : :obj:`ValidationResult`
+           Result object to accumulate validation errors.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

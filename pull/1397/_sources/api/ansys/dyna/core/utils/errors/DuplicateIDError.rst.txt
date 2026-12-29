@@ -1,0 +1,87 @@
+
+
+
+
+
+
+:class:`DuplicateIDError`
+=========================
+
+
+.. py:exception:: ansys.dyna.core.utils.errors.DuplicateIDError(keyword_type, field_name, duplicate_values)
+
+   Bases: :py:obj:`ValidationError`
+
+
+   
+   Error raised when duplicate IDs are found.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: DuplicateIDError
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~keyword_type`
+            - 
+          * - :py:attr:`~field_name`
+            - 
+          * - :py:attr:`~duplicate_values`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.utils.errors import DuplicateIDError
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: keyword_type
+
+.. py:attribute:: field_name
+
+.. py:attribute:: duplicate_values
+
+
+
+
+

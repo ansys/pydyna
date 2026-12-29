@@ -1,0 +1,46 @@
+
+
+
+
+
+
+The ``manual_keywords.py`` module
+=================================
+
+.. py:module:: ansys.dyna.core.keywords.keyword_classes.manual_keywords
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Module for manual keyword overrides.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+

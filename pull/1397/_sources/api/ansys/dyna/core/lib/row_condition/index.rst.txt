@@ -1,0 +1,123 @@
+
+
+
+
+
+
+The ``row_condition.py`` module
+===============================
+
+.. py:module:: ansys.dyna.core.lib.row_condition
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: row_condition
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.row_condition.RowCondition`
+            - Condition deciding, row by row, whether a sub-card of a ``TableCardGroup`` has a data line.
+
+
+
+
+
+    .. tab-item:: Functions
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~is_missing`
+            - Return whether a field value is unset: ``None``, ``pd.NA`` or NaN.
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> RowCondition</api/ansys/dyna/core/lib/row_condition/RowCondition>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Per-row conditions for the sub-cards of a ``TableCardGroup``.
+
+Each row of a ``TableCardGroup`` is written as one data line per sub-card. A row
+condition makes a sub-card's line depend on the row's own values, for example the
+THIC5-THIC8 line of ``*ELEMENT_SHELL_THICKNESS``, which only elements with mid-side
+nodes have.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+Module detail
+-------------
+
+.. py:function:: is_missing(value: Any) -> bool
+
+   
+   Return whether a field value is unset: ``None``, ``pd.NA`` or NaN.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+

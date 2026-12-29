@@ -1,0 +1,97 @@
+
+
+
+
+
+
+:class:`Transform`
+==================
+
+
+.. py:class:: ansys.dyna.core.lib.transforms.base_transform.Transform(xform: ansys.dyna.core.keywords.IncludeTransform, context: ansys.dyna.core.lib.import_handler.ImportContext)
+
+   
+   Transform base class.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: Transform
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~transform`
+            - Transform the given keyword.
+
+
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.transforms.base_transform import Transform
+
+
+
+Method detail
+-------------
+
+.. py:method:: transform(keyword) -> None
+
+   
+   Transform the given keyword.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

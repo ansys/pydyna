@@ -1,0 +1,28 @@
+
+
+.. _sphx_glr_examples_Buckling_Beer_Can:
+
+Beer can buckling
+=================
+
+This example is adapted from `https://lsdyna.ansys.com/example-nonlinear-2/` to run from
+Python. It is a highly nonlinear problem that whose solution will not fully converge, but
+that is expected.
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+

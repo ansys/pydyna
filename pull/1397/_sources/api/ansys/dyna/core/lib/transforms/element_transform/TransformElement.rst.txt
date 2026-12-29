@@ -1,0 +1,100 @@
+
+
+
+
+
+
+:class:`TransformElement`
+=========================
+
+
+.. py:class:: ansys.dyna.core.lib.transforms.element_transform.TransformElement(xform: ansys.dyna.core.keywords.IncludeTransform, context: ansys.dyna.core.lib.import_handler.ImportContext)
+
+   Bases: :py:obj:`ansys.dyna.core.lib.transform.Transform`
+
+
+   
+   Transform base class.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: TransformElement
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~transform`
+            - Transform element IDs, node IDs, and part IDs in the given keyword.
+
+
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.transforms.element_transform import TransformElement
+
+
+
+Method detail
+-------------
+
+.. py:method:: transform(keyword: Any)
+
+   
+   Transform element IDs, node IDs, and part IDs in the given keyword.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

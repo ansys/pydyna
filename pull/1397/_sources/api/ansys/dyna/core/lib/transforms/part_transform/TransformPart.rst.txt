@@ -1,0 +1,100 @@
+
+
+
+
+
+
+:class:`TransformPart`
+======================
+
+
+.. py:class:: ansys.dyna.core.lib.transforms.part_transform.TransformPart(xform: ansys.dyna.core.keywords.IncludeTransform, context: ansys.dyna.core.lib.import_handler.ImportContext)
+
+   Bases: :py:obj:`ansys.dyna.core.lib.transform.Transform`
+
+
+   
+   Transform base class.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: TransformPart
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~transform`
+            - Transform the part IDs defined by the given *PART keyword.
+
+
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.transforms.part_transform import TransformPart
+
+
+
+Method detail
+-------------
+
+.. py:method:: transform(keyword: Any)
+
+   
+   Transform the part IDs defined by the given *PART keyword.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

@@ -1,0 +1,125 @@
+
+
+
+
+
+
+The ``transforms`` package
+==============================
+
+.. py:module:: ansys.dyna.core.lib.transforms
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+.. py:currentmodule:: transforms
+.. tab-set::
+
+    .. tab-item:: Subpackages
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.transforms.utils`
+            - Utilities for transformation matrices.
+
+
+
+    .. tab-item:: Submodules
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.transforms.base_transform`
+            - Base Transform class.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.transforms.element_transform`
+            - Module for transforming element data.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.transforms.node_transform`
+            - Transformation handler for *NODE.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.transforms.part_transform`
+            - Module for transforming *PART data.
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-md-package"></span> utils</api/ansys/dyna/core/lib/transforms/utils/index>
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-fa-file"></span> base_transform</api/ansys/dyna/core/lib/transforms/base_transform/index>
+    <span class="nf nf-fa-file"></span> element_transform</api/ansys/dyna/core/lib/transforms/element_transform/index>
+    <span class="nf nf-fa-file"></span> node_transform</api/ansys/dyna/core/lib/transforms/node_transform/index>
+    <span class="nf nf-fa-file"></span> part_transform</api/ansys/dyna/core/lib/transforms/part_transform/index>
+
+
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+Module for transforms.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+

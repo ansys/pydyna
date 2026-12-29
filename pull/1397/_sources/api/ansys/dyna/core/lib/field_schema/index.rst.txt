@@ -1,0 +1,90 @@
+
+
+
+
+
+
+The ``field_schema.py`` module
+==============================
+
+.. py:module:: ansys.dyna.core.lib.field_schema
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: field_schema
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.field_schema.FieldSchema`
+            - Immutable schema for a single field in a Card.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.field_schema.CardSchema`
+            - Immutable schema for an entire Card.
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> FieldSchema</api/ansys/dyna/core/lib/field_schema/FieldSchema>
+    <span class="nf nf-cod-symbol_class"></span> CardSchema</api/ansys/dyna/core/lib/field_schema/CardSchema>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Field schema definitions for efficient Card operations.
+
+This module provides immutable schema definitions that can be shared across
+all Card instances of the same type, avoiding repeated object creation.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

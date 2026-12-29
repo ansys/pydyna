@@ -1,0 +1,93 @@
+
+
+
+
+
+
+:class:`ReadResult`
+===================
+
+
+.. py:class:: ansys.dyna.core.lib.card_interface.ReadResult
+
+   
+   Result of reading a card from a buffer.
+
+
+
+   :Attributes:
+
+       **warnings** : :class:`python:list` :obj:`of` :class:`python:str`
+           Warning messages generated during card parsing.
+
+       **reached_end** : :ref:`bool <python:bltin-boolean-values>`
+           Whether reading reached the end of the keyword (for unbounded reads).
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ReadResult
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~warnings`
+            - 
+          * - :py:attr:`~reached_end`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.card_interface import ReadResult
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: warnings
+   :type:  List[str]
+   :value: []
+
+
+.. py:attribute:: reached_end
+   :type:  bool
+   :value: False
+
+
+
+
+
+

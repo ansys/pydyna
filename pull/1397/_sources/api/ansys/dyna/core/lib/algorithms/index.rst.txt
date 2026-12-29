@@ -1,0 +1,110 @@
+
+
+
+
+
+
+The ``algorithms`` package
+==============================
+
+.. py:module:: ansys.dyna.core.lib.algorithms
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+.. py:currentmodule:: algorithms
+.. tab-set::
+
+
+    .. tab-item:: Submodules
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.algorithms.apply_lspp_defaults`
+            - Apply LSPP defaults to keyword fields.
+
+
+
+
+
+
+
+    .. tab-item:: Functions
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~apply_lspp_defaults`
+            - Retroactively apply LSPP defaults to all ``None``-valued fields in a keyword.
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-fa-file"></span> apply_lspp_defaults</api/ansys/dyna/core/lib/algorithms/apply_lspp_defaults/index>
+
+
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+Algorithms for manipulating keyword structures.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+Module detail
+-------------
+
+
+
+

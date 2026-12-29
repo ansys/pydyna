@@ -1,0 +1,27 @@
+
+
+.. _sphx_glr_examples_John_Reid_Pipe:
+
+Pipe
+====
+
+This example is adapted from `https://lsdyna.ansys.com/pipe-d51/` to run from Python.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+

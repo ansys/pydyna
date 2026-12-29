@@ -1,0 +1,80 @@
+
+
+
+
+
+
+The ``section_beam_version_0_11_0.py`` module
+=============================================
+
+.. py:module:: ansys.dyna.core.keywords.keyword_classes.manual.section_beam_version_0_11_0
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: section_beam_version_0_11_0
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.keywords.keyword_classes.manual.section_beam_version_0_11_0.SectionBeamLegacy`
+            - Legacy DYNA SECTION_BEAM keyword (pydyna 0.11.0 API).
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> SectionBeamLegacy</api/ansys/dyna/core/keywords/keyword_classes/manual/section_beam_version_0_11_0/SectionBeamLegacy>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Legacy SectionBeam implementation preserved from pydyna 0.11.0.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

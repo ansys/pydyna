@@ -1,0 +1,179 @@
+
+
+
+
+
+
+The ``validators.py`` module
+============================
+
+.. py:module:: ansys.dyna.core.lib.validators
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: validators
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.ValidationResult`
+            - Result of a validation operation.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.Validator`
+            - Base class for all validators.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.RequiredFieldValidator`
+            - Validator that checks for required fields in keywords.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.UniqueIDValidator`
+            - Validator that checks for unique ID fields across keyword types.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.KeywordValidator`
+            - Validator that calls _is_valid() on all keywords.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.GloballyUniqueKeywordValidator`
+            - Validator that checks for keywords that should appear at most once in a deck.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.CustomValidator`
+            - Validator that wraps a custom validation function.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.ValidatorRegistry`
+            - Registry for managing validators.
+
+
+
+    .. tab-item:: Enums
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.validators.ValidationSeverity`
+            - Severity levels for validation rules.
+
+
+
+
+
+    .. tab-item:: Attributes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~logger`
+            - 
+
+
+
+    .. tab-item:: Constants
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~GLOBALLY_UNIQUE_KEYWORDS`
+            - 
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> ValidationResult</api/ansys/dyna/core/lib/validators/ValidationResult>
+    <span class="nf nf-cod-symbol_class"></span> Validator</api/ansys/dyna/core/lib/validators/Validator>
+    <span class="nf nf-cod-symbol_class"></span> RequiredFieldValidator</api/ansys/dyna/core/lib/validators/RequiredFieldValidator>
+    <span class="nf nf-cod-symbol_class"></span> UniqueIDValidator</api/ansys/dyna/core/lib/validators/UniqueIDValidator>
+    <span class="nf nf-cod-symbol_class"></span> KeywordValidator</api/ansys/dyna/core/lib/validators/KeywordValidator>
+    <span class="nf nf-cod-symbol_class"></span> GloballyUniqueKeywordValidator</api/ansys/dyna/core/lib/validators/GloballyUniqueKeywordValidator>
+    <span class="nf nf-cod-symbol_class"></span> CustomValidator</api/ansys/dyna/core/lib/validators/CustomValidator>
+    <span class="nf nf-cod-symbol_class"></span> ValidatorRegistry</api/ansys/dyna/core/lib/validators/ValidatorRegistry>
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_enum"></span> ValidationSeverity</api/ansys/dyna/core/lib/validators/ValidationSeverity>
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Validation framework for PyDYNA keywords and decks.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+Module detail
+-------------
+
+.. py:data:: GLOBALLY_UNIQUE_KEYWORDS
+
+.. py:data:: logger
+
+
+

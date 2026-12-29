@@ -1,0 +1,87 @@
+
+
+
+
+
+
+:class:`ValidationError`
+========================
+
+
+.. py:exception:: ansys.dyna.core.utils.errors.ValidationError(msg='', keyword=None, severity='error')
+
+   Bases: :py:obj:`Exception`
+
+
+   
+   Base class for validation errors in PyDYNA.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ValidationError
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~keyword`
+            - 
+          * - :py:attr:`~severity`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.utils.errors import ValidationError
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: keyword
+   :value: None
+
+
+.. py:attribute:: severity
+   :value: 'error'
+
+
+
+
+
+

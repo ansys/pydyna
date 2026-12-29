@@ -1,0 +1,87 @@
+
+
+
+
+
+
+The ``card_interface.py`` module
+================================
+
+.. py:module:: ansys.dyna.core.lib.card_interface
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: card_interface
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.card_interface.ReadResult`
+            - Result of reading a card from a buffer.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.card_interface.CardInterface`
+            - Abstract base class for all the implementations of keyword cards.
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> ReadResult</api/ansys/dyna/core/lib/card_interface/ReadResult>
+    <span class="nf nf-cod-symbol_class"></span> CardInterface</api/ansys/dyna/core/lib/card_interface/CardInterface>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Module for card interface.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

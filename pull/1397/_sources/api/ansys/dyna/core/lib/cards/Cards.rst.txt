@@ -1,0 +1,214 @@
+
+
+
+
+
+
+:class:`Cards`
+==============
+
+
+.. py:class:: ansys.dyna.core.lib.cards.Cards(keyword)
+
+   
+   Base class for card containers with I/O.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: Cards
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~write`
+            - Writes the cards to `buf` using `format`.
+          * - :py:attr:`~before_read`
+            - Pre-read hook; subclasses may peek the buffer before card iteration.
+          * - :py:attr:`~after_read`
+            - Post-read hook; subclasses may synchronize state after all cards are read.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~parameter_set`
+            - Get the parameter set for this Cards instance.
+          * - :py:attr:`~options`
+            - Gets the options_api of this keyword, if any
+
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.cards import Cards
+
+Property detail
+---------------
+
+.. py:property:: parameter_set
+   :type: Optional[ansys.dyna.core.lib.parameters.ParameterSet]
+
+
+   
+   Get the parameter set for this Cards instance.
+
+   For KeywordBase (where self has _parameter_set): returns self._parameter_set.
+   For CardSet items (where self._keyword exists): returns self._keyword._parameter_set.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: options
+   :type: ansys.dyna.core.lib.option_card.Options
+
+
+   
+   Gets the options_api of this keyword, if any
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+Method detail
+-------------
+
+.. py:method:: write(buf: TextIO, format: ansys.dyna.core.lib.format_type.format_type, comment: Optional[bool] = True, retain_parameters: bool = False, **kwargs)
+
+   
+   Writes the cards to `buf` using `format`.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: before_read(buf: TextIO) -> None
+
+   
+   Pre-read hook; subclasses may peek the buffer before card iteration.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: after_read() -> None
+
+   
+   Post-read hook; subclasses may synchronize state after all cards are read.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

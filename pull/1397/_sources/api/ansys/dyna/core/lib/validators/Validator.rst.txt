@@ -1,0 +1,157 @@
+
+
+
+
+
+
+:class:`Validator`
+==================
+
+
+.. py:class:: ansys.dyna.core.lib.validators.Validator(severity: ValidationSeverity = ValidationSeverity.ERROR)
+
+   Bases: :py:obj:`abc.ABC`
+
+
+   
+   Base class for all validators.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+.. py:currentmodule:: Validator
+
+Overview
+--------
+
+.. tab-set::
+
+   .. tab-item:: Abstract methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~validate`
+            - Validate the deck.
+          * - :py:attr:`~get_name`
+            - Get the name of this validator.
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~severity`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.validators import Validator
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: severity
+
+
+
+Method detail
+-------------
+
+.. py:method:: validate(deck: ansys.dyna.core.lib.deck.Deck, result: ValidationResult) -> None
+   :abstractmethod:
+
+
+   
+   Validate the deck.
+
+
+   :Parameters:
+
+       **deck** : :obj:`Deck`
+           The deck to validate.
+
+       **result** : :obj:`ValidationResult`
+           Result object to accumulate validation errors.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: get_name() -> str
+   :abstractmethod:
+
+
+   
+   Get the name of this validator.
+
+
+
+
+
+   :Returns:
+
+       :class:`python:str`
+           Validator name for logging and registration.
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

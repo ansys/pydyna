@@ -1,0 +1,155 @@
+
+
+
+
+
+
+The ``ansys.dyna.core`` library
+===============================
+
+.. py:module:: ansys.dyna.core
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+.. py:currentmodule:: core
+.. tab-set::
+
+    .. tab-item:: Subpackages
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.keywords`
+            - ANSYS Dyna Keywords Module.
+
+
+          * - :py:obj:`~ansys.dyna.core.lib`
+            - Module for core library.
+
+
+          * - :py:obj:`~ansys.dyna.core.run`
+            - Module for running LS-DYNA simulations.
+
+
+
+    .. tab-item:: Submodules
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.__main__`
+            - CLI for PyDyna.
+
+
+
+
+
+
+
+
+    .. tab-item:: Attributes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~__version__`
+            - 
+
+
+
+    .. tab-item:: Constants
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~AGENT_INSTRUCTIONS`
+            - 
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-md-package"></span> keywords</api/ansys/dyna/core/keywords/index>
+    <span class="nf nf-md-package"></span> lib</api/ansys/dyna/core/lib/index>
+    <span class="nf nf-md-package"></span> run</api/ansys/dyna/core/run/index>
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-fa-file"></span> __main__</api/ansys/dyna/core/__main__/index>
+
+
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+Module for core functionality.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+Module detail
+-------------
+
+.. py:data:: AGENT_INSTRUCTIONS
+   :type:  str
+   :value: ''
+
+
+.. py:data:: __version__
+
+
+

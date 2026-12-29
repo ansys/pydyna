@@ -1,0 +1,196 @@
+
+
+
+
+
+
+:class:`OptionSpec`
+===================
+
+
+.. py:class:: ansys.dyna.core.lib.option_card.OptionSpec(name: str, card_order: str | int, title_order: int, aliases: Iterable[str] = ())
+
+   
+   Represents the specification of an option card.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+.. py:currentmodule:: OptionSpec
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~name`
+            - Get the name of the option.
+          * - :py:attr:`~position`
+            - Get the card position of the option.
+          * - :py:attr:`~title_order`
+            - Get the title order of the option.
+          * - :py:attr:`~aliases`
+            - Other title spellings that select this same card.
+
+
+
+
+   .. tab-item:: Special methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~__repr__`
+            - 
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.option_card import OptionSpec
+
+Property detail
+---------------
+
+.. py:property:: name
+   :type: str
+
+
+   
+   Get the name of the option.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: position
+   :type: ansys.dyna.core.lib.card_position.CardPosition
+
+
+   
+   Get the card position of the option.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: title_order
+   :type: int
+
+
+   
+   Get the title order of the option.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: aliases
+   :type: Tuple[str, ...]
+
+
+   
+   Other title spellings that select this same card.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+Method detail
+-------------
+
+.. py:method:: __repr__() -> str
+
+
+
+

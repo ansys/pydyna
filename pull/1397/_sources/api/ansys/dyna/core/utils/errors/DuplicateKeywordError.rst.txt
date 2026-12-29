@@ -1,0 +1,87 @@
+
+
+
+
+
+
+:class:`DuplicateKeywordError`
+==============================
+
+
+.. py:exception:: ansys.dyna.core.utils.errors.DuplicateKeywordError(keyword_type, subkeyword, count)
+
+   Bases: :py:obj:`ValidationError`
+
+
+   
+   Error raised when a globally unique keyword appears more than once.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: DuplicateKeywordError
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~keyword_type`
+            - 
+          * - :py:attr:`~subkeyword`
+            - 
+          * - :py:attr:`~count`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.utils.errors import DuplicateKeywordError
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: keyword_type
+
+.. py:attribute:: subkeyword
+
+.. py:attribute:: count
+
+
+
+
+

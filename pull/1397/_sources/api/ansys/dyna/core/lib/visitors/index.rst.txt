@@ -1,0 +1,114 @@
+
+
+
+
+
+
+The ``visitors`` package
+============================
+
+.. py:module:: ansys.dyna.core.lib.visitors
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: visitors
+.. tab-set::
+
+
+    .. tab-item:: Submodules
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.visitors.keyword_card_visitor`
+            - Base visitor class for traversing the cards of a keyword.
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.visitors.KeywordCardVisitor`
+            - Base class for visiting the cards of a keyword.
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-fa-file"></span> keyword_card_visitor</api/ansys/dyna/core/lib/visitors/keyword_card_visitor/index>
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> KeywordCardVisitor</api/ansys/dyna/core/lib/visitors/KeywordCardVisitor>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+Visitor classes for traversing keyword structures.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

@@ -1,0 +1,291 @@
+
+
+
+
+
+
+:class:`ValidationResult`
+=========================
+
+
+.. py:class:: ansys.dyna.core.lib.validators.ValidationResult
+
+   
+   Result of a validation operation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ValidationResult
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~add_error`
+            - Add an error to the result.
+          * - :py:attr:`~has_errors`
+            - Check if there are any errors.
+          * - :py:attr:`~has_warnings`
+            - Check if there are any warnings.
+          * - :py:attr:`~get_summary`
+            - Get a summary of validation results.
+          * - :py:attr:`~raise_if_errors`
+            - Raise an exception if there are any errors.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~is_valid`
+            - Check if validation passed (no errors).
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~errors`
+            - 
+          * - :py:attr:`~warnings`
+            - 
+          * - :py:attr:`~info`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.validators import ValidationResult
+
+Property detail
+---------------
+
+.. py:property:: is_valid
+   :type: bool
+
+
+   
+   Check if validation passed (no errors).
+
+
+
+
+
+   :Returns:
+
+       :ref:`bool <python:bltin-boolean-values>`
+           True if no errors, False otherwise.
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: errors
+   :type:  List[ansys.dyna.core.utils.errors.ValidationError]
+   :value: []
+
+
+.. py:attribute:: warnings
+   :type:  List[ansys.dyna.core.utils.errors.ValidationError]
+   :value: []
+
+
+.. py:attribute:: info
+   :type:  List[ansys.dyna.core.utils.errors.ValidationError]
+   :value: []
+
+
+
+
+Method detail
+-------------
+
+.. py:method:: add_error(error: ansys.dyna.core.utils.errors.ValidationError) -> None
+
+   
+   Add an error to the result.
+
+
+   :Parameters:
+
+       **error** : :obj:`ValidationError`
+           The validation error to add.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: has_errors() -> bool
+
+   
+   Check if there are any errors.
+
+
+
+
+
+   :Returns:
+
+       :ref:`bool <python:bltin-boolean-values>`
+           True if there are errors, False otherwise.
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: has_warnings() -> bool
+
+   
+   Check if there are any warnings.
+
+
+
+
+
+   :Returns:
+
+       :ref:`bool <python:bltin-boolean-values>`
+           True if there are warnings, False otherwise.
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: get_summary() -> str
+
+   
+   Get a summary of validation results.
+
+
+
+
+
+   :Returns:
+
+       :class:`python:str`
+           Summary string with counts of errors, warnings, and info messages.
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: raise_if_errors() -> None
+
+   
+   Raise an exception if there are any errors.
+
+
+
+
+
+
+
+
+
+   :Raises:
+
+       :obj:`ValidationError`
+           If there are any errors in the result.
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

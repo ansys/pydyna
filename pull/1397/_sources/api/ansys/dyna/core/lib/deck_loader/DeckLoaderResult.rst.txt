@@ -1,0 +1,185 @@
+
+
+
+
+
+
+:class:`DeckLoaderResult`
+=========================
+
+
+.. py:class:: ansys.dyna.core.lib.deck_loader.DeckLoaderResult
+
+   
+   A class containing the result of an attempted deck load.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: DeckLoaderResult
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~add_unprocessed_keyword`
+            - Add a keyword that was not processed during the deck load.
+          * - :py:attr:`~add_warning`
+            - Add a warning message (e.g. from parameter processing errors).
+          * - :py:attr:`~get_summary`
+            - Get a summary of unprocessed keywords.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~warnings`
+            - Warnings collected during the load (parameter errors, etc.).
+
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.deck_loader import DeckLoaderResult
+
+Property detail
+---------------
+
+.. py:property:: warnings
+   :type: List[str]
+
+
+   
+   Warnings collected during the load (parameter errors, etc.).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+Method detail
+-------------
+
+.. py:method:: add_unprocessed_keyword(name: str) -> None
+
+   
+   Add a keyword that was not processed during the deck load.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: add_warning(message: str) -> None
+
+   
+   Add a warning message (e.g. from parameter processing errors).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: get_summary() -> str
+
+   
+   Get a summary of unprocessed keywords.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+

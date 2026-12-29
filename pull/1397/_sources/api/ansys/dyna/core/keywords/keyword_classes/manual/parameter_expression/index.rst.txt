@@ -1,0 +1,98 @@
+
+
+
+
+
+
+The ``parameter_expression.py`` module
+======================================
+
+.. py:module:: ansys.dyna.core.keywords.keyword_classes.manual.parameter_expression
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: parameter_expression
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.keywords.keyword_classes.manual.parameter_expression.ParameterExpression`
+            - PARAMETER_EXPRESSION with raw parsing that preserves expression text.
+
+
+          * - :py:obj:`~ansys.dyna.core.keywords.keyword_classes.manual.parameter_expression.ParameterExpressionLocal`
+            - PARAMETER_EXPRESSION_LOCAL with raw parsing that preserves expression text.
+
+
+          * - :py:obj:`~ansys.dyna.core.keywords.keyword_classes.manual.parameter_expression.ParameterExpressionNoecho`
+            - PARAMETER_EXPRESSION_NOECHO with raw parsing that preserves expression text.
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> ParameterExpression</api/ansys/dyna/core/keywords/keyword_classes/manual/parameter_expression/ParameterExpression>
+    <span class="nf nf-cod-symbol_class"></span> ParameterExpressionLocal</api/ansys/dyna/core/keywords/keyword_classes/manual/parameter_expression/ParameterExpressionLocal>
+    <span class="nf nf-cod-symbol_class"></span> ParameterExpressionNoecho</api/ansys/dyna/core/keywords/keyword_classes/manual/parameter_expression/ParameterExpressionNoecho>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Custom PARAMETER_EXPRESSION keywords with raw parsing.
+
+Expression keywords contain &param references as expression operands,
+not parameter substitutions. These classes override _read_data to use
+raw parsing from lib/parameter_keyword_helpers.py.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

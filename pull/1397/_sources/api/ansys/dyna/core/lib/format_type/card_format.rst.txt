@@ -1,0 +1,86 @@
+
+
+
+
+
+
+:class:`card_format`
+====================
+
+
+.. py:class:: ansys.dyna.core.lib.format_type.card_format
+
+   
+   Card serialization format for LS-DYNA keywords.
+
+   Controls whether cards are written in fixed-width or comma-delimited format.
+   LS-DYNA supports both formats, and they can be mixed within a deck (but not within a card).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: card_format
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~fixed`
+            - 
+          * - :py:attr:`~csv`
+            - 
+
+
+
+
+
+
+Import detail
+-------------
+
+.. code-block:: python
+
+    from ansys.dyna.core.lib.format_type import card_format
+
+
+Attribute detail
+----------------
+
+.. py:attribute:: fixed
+   :value: 'fixed'
+
+
+.. py:attribute:: csv
+   :value: 'csv'
+
+
+
+
+
+

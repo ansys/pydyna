@@ -1,0 +1,100 @@
+
+
+
+
+
+
+The ``card_position.py`` module
+===============================
+
+.. py:module:: ansys.dyna.core.lib.card_position
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: card_position
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.card_position.CardPosition`
+            - Position of an option card set within a keyword's card sequence.
+
+
+
+    .. tab-item:: Enums
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.card_position.CardPlacement`
+            - Placement of an option card set relative to the keyword's main cards.
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> CardPosition</api/ansys/dyna/core/lib/card_position/CardPosition>
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_enum"></span> CardPlacement</api/ansys/dyna/core/lib/card_position/CardPlacement>
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Card position type for option card ordering.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+

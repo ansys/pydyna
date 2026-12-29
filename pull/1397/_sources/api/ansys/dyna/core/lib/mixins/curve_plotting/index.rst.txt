@@ -1,0 +1,97 @@
+
+
+
+
+
+
+The ``curve_plotting.py`` module
+================================
+
+.. py:module:: ansys.dyna.core.lib.mixins.curve_plotting
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: curve_plotting
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.dyna.core.lib.mixins.curve_plotting.CurvePlottingMixin`
+            - Mixin that provides plotting capabilities for DefineCurve classes.
+
+
+
+
+
+
+    .. tab-item:: Attributes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~logger`
+            - 
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> CurvePlottingMixin</api/ansys/dyna/core/lib/mixins/curve_plotting/CurvePlottingMixin>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+Mixin providing curve plotting functionality for DefineCurve classes.
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+Module detail
+-------------
+
+.. py:data:: logger
+
+
+
