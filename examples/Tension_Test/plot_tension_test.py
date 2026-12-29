@@ -29,6 +29,7 @@ postprocessing also requires an Ansys DPF server capable of reading ``d3plot``.
 # the axial direction, with three additional transverse constraints preventing
 # rigid-body motion. Equal nodal forces are applied to the four right-face
 # nodes, increasing linearly to 210 N and then holding.
+# A conservative timestep scale keeps the fully integrated elements stable.
 
 from contextlib import redirect_stderr, redirect_stdout
 from io import StringIO
@@ -105,6 +106,7 @@ def write_input_files(directory: Path) -> None:
     deck.extend(
         [
             kwd.ControlTermination(endtim=1.5e-4),
+            kwd.ControlTimestep(tssfac=0.5),
             kwd.DatabaseBinaryD3Plot(dt=5e-6),
             kwd.DatabaseNodout(dt=1e-6),
             kwd.DatabaseHistoryNode(id1=41),
