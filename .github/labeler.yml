@@ -44,6 +44,11 @@
       - changed-files:
           - all-globs-to-all-files: ['THIS-NEVER-MATCHES-A-FILE']
 
+'docs:deploy':
+  - all:
+      - changed-files:
+          - all-globs-to-all-files: ['THIS-NEVER-MATCHES-A-FILE']
+
 'tests:skip':
   - all:
       - changed-files:

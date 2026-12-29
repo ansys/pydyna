@@ -209,7 +209,7 @@ jobs:
   doc-deploy-pr:
     name: "Deploy PR documentation"
     runs-on: ubuntu-latest
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' && contains(github.event.pull_request.labels.*.name, 'docs:deploy')
     permissions:
       contents: write # To push documentation to the gh-pages branch
       pull-requests: write # To post comments with doc links
