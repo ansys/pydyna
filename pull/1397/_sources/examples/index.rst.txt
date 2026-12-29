@@ -294,10 +294,10 @@ no download or separately installed data file is required.
 
 .. only:: html
 
-  .. image:: /examples/Tension_Test/images/thumb/sphx_glr_plot_tension_test_thumb.png
+  .. image:: /examples/tension-test/images/thumb/sphx_glr_plot_tension_test_thumb.png
     :alt:
 
-  :doc:`/examples/Tension_Test/plot_tension_test`
+  :doc:`/examples/tension-test/plot_tension_test`
 
 .. raw:: html
 
@@ -322,7 +322,7 @@ no download or separately installed data file is required.
    /examples/John_Reid_Pipe/index.rst
    /examples/Optimization/index.rst
    /examples/Taylor_Bar/index.rst
-   /examples/Tension_Test/index.rst
+   /examples/tension-test/index.rst
 
 
 

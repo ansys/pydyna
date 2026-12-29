@@ -1,0 +1,64 @@
+
+
+.. _sphx_glr_examples_tension-test:
+
+Elastic tension test
+====================
+
+This example builds and solves an original elastic bar model, inspired by the
+tension examples in the LS-DYNA Knowledge Base.
+
+Run ``python examples/Tension_Test/plot_tension_test.py`` with PyDyna,
+Matplotlib, PyVista, a supported licensed LS-DYNA solver, and a DPF server installed.
+The output directory is logged when the script runs. It contains the generated
+input deck, mesh include, and solver results. The displacement plot compares the
+dynamic response with the 0.01 mm static estimate at the final load.
+The example also displays a 3D mesh diagram with axial restraints and load arrows.
+The model uses a conservative timestep scale of 0.5 for explicit stability
+with its fully integrated solid elements.
+
+The original, generated mesh is also available as ``data/tension_mesh.k`` for
+hosting in an example-data repository. The script regenerates this dataset, so
+no download or separately installed data file is required.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="This example creates a solid bar and pulls it in tension. It is inspired by the tension exercises in the LS-DYNA Knowledge Base. The geometry, mesh, material, and loading below are an original, simplified model, not the knowledge-base input deck.">
+
+.. only:: html
+
+  .. image:: /examples/tension-test/images/thumb/sphx_glr_plot_tension_test_thumb.png
+    :alt:
+
+  :doc:`/examples/tension-test/plot_tension_test`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Elastic tension test</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /examples/tension-test/plot_tension_test
+
