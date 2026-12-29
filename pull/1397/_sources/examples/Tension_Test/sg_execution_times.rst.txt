@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:37.057** total execution time for 1 file **from examples/Tension_Test**:
+**00:34.744** total execution time for 1 file **from examples/Tension_Test**:
 
 .. container::
 
@@ -33,5 +33,5 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_examples_Tension_Test_plot_tension_test.py` (``plot_tension_test.py``)
-     - 00:37.057
+     - 00:34.744
      - 0.0
