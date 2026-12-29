@@ -41,9 +41,12 @@ import tempfile
 
 import ansys.dpf.core as dpf
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
+import pyvista as pv
 
 from ansys.dyna.core import Deck, keywords as kwd
+from ansys.dyna.core.lib.deck_plotter import get_polydata
 from ansys.dyna.core.run import run_dyna
 
 logger = logging.getLogger(__name__)
@@ -123,6 +126,40 @@ def write_input_files(directory: Path) -> None:
 
 
 ###############################################################################
+# View the model
+# ~~~~~~~~~~~~~~
+# The diagram shows the actual finite-element mesh, the axially restrained
+# left-face nodes, and the four nodal forces pulling the right face along +x.
+# Arrow lengths are illustrative, not proportional to displacement.
+
+
+def plot_model(directory: Path) -> None:
+    """Display the bar mesh, axial restraint, and applied loading."""
+    deck = Deck()
+    deck.import_file(str(directory / INPUT_NAME))
+    mesh = get_polydata(deck, cwd=str(directory))
+    nodes = next(deck.expand(cwd=str(directory)).get_kwds_by_type("NODE")).nodes
+    supports = nodes.loc[nodes["x"] == 0.0, ["x", "y", "z"]].to_numpy()
+    loaded_nodes = nodes.loc[nodes["x"] == 10.0, ["x", "y", "z"]].to_numpy()
+
+    plotter = pv.Plotter(window_size=(1000, 500))
+    plotter.add_mesh(mesh, color="lightsteelblue", show_edges=True)
+    plotter.add_points(supports, color="darkorange", point_size=14, render_points_as_spheres=True)
+    plotter.add_arrows(loaded_nodes, np.tile([1.5, 0.0, 0.0], (len(loaded_nodes), 1)), color="crimson")
+    plotter.add_point_labels(
+        [[0.0, 0.5, 1.4], [11.0, 0.5, 1.4]],
+        ["Axial restraint", "210 N total (+x)"],
+        font_size=16,
+        show_points=False,
+        always_visible=True,
+    )
+    plotter.add_text("Elastic tension test: 10 x 1 x 1 mm", font_size=14)
+    plotter.add_axes()
+    plotter.camera_position = [(17.0, -12.0, 9.0), (5.5, 0.5, 0.5), (0.0, 0.0, 1.0)]
+    plotter.show()
+
+
+###############################################################################
 # Solve and inspect the results
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # The generated ``tension_mesh.k`` is a standalone include dataset. It can be
@@ -152,10 +189,11 @@ def displacement_history(result_file: Path) -> tuple[list[float], list[float]]:
 
 
 def main() -> None:
-    """Generate the input, run LS-DYNA, and plot the displacement history."""
+    """Show the model, run LS-DYNA, and plot the displacement history."""
     directory = Path(tempfile.mkdtemp(prefix="pydyna_tension_")).resolve()
     write_input_files(directory)
     logger.info("Input deck and mesh: %s", directory)
+    plot_model(directory)
 
     # The local runner changes the process working directory.
     original_directory = Path.cwd()
