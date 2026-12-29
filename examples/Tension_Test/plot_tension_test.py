@@ -30,9 +30,12 @@ postprocessing also requires an Ansys DPF server capable of reading ``d3plot``.
 # rigid-body motion. Equal nodal forces are applied to the four right-face
 # nodes, increasing linearly to 210 N and then holding.
 
+from contextlib import redirect_stderr, redirect_stdout
+from io import StringIO
 import logging
 import os
 from pathlib import Path
+import subprocess
 import tempfile
 
 import ansys.dpf.core as dpf
@@ -154,10 +157,16 @@ def main() -> None:
 
     # The local runner changes the process working directory.
     original_directory = Path.cwd()
+    solver_output = StringIO()
     try:
-        run_dyna(INPUT_NAME, working_directory=str(directory))
+        with redirect_stdout(solver_output), redirect_stderr(solver_output):
+            run_dyna(INPUT_NAME, working_directory=str(directory))
+    except subprocess.CalledProcessError as error:
+        # Sphinx-Gallery otherwise hides the solver's output in a failed build.
+        raise RuntimeError(f"LS-DYNA failed in {directory}:\n{solver_output.getvalue()}") from error
     finally:
         os.chdir(original_directory)
+    logger.info("%s", solver_output.getvalue())
 
     for filename in ("d3plot", "nodout"):
         if not (directory / filename).is_file():
