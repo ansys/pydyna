@@ -24,11 +24,34 @@ the `LS-DYNA Knowledge Base <_ls_dyna_knowledge_base>`_.
 
 .. thumbnail-parent-div-open
 
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="This example demonstrates the Jupyter notebook support for deck.plot(). The plotting system automatically detects Jupyter environments and adjusts the PyVista backend accordingly.">
+
+.. only:: html
+
+  .. image:: /examples/images/thumb/sphx_glr_jupyter_plotting_demo_thumb.png
+    :alt:
+
+  :doc:`/examples/jupyter_plotting_demo`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Jupyter notebook plotting</div>
+    </div>
+
+
 .. thumbnail-parent-div-close
 
 .. raw:: html
 
     </div>
+
+
+.. toctree::
+   :hidden:
+
+   /examples/jupyter_plotting_demo
 
 Beer can buckling
 =================
@@ -47,6 +70,23 @@ that is expected.
     <div class="sphx-glr-thumbnails">
 
 .. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Buckling of beer can example">
+
+.. only:: html
+
+  .. image:: /examples/Buckling_Beer_Can/images/thumb/sphx_glr_plot_beercan_thumb.png
+    :alt:
+
+  :doc:`/examples/Buckling_Beer_Can/plot_beercan`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Buckling of beer can example</div>
+    </div>
+
 
 .. thumbnail-parent-div-close
 
@@ -72,6 +112,23 @@ This example is adapted from `https://lsdyna.ansys.com/pendlum/` to run from Pyt
 
 .. thumbnail-parent-div-open
 
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="John Reid pendulum example">
+
+.. only:: html
+
+  .. image:: /examples/John_Reid_Pendulum/images/thumb/sphx_glr_plot_john_reid_pendulum_thumb.png
+    :alt:
+
+  :doc:`/examples/John_Reid_Pendulum/plot_john_reid_pendulum`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">John Reid pendulum example</div>
+    </div>
+
+
 .. thumbnail-parent-div-close
 
 .. raw:: html
@@ -94,6 +151,23 @@ This example is adapted from `https://lsdyna.ansys.com/pipe-d51/` to run from Py
     <div class="sphx-glr-thumbnails">
 
 .. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="John Reid pipe example">
+
+.. only:: html
+
+  .. image:: /examples/John_Reid_Pipe/images/thumb/sphx_glr_plot_john_pipe_thumb.png
+    :alt:
+
+  :doc:`/examples/John_Reid_Pipe/plot_john_pipe`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">John Reid pipe example</div>
+    </div>
+
 
 .. thumbnail-parent-div-close
 
@@ -119,6 +193,23 @@ This example demonstrates how to optimize the thickness of a plate using PyDYNA.
 
 .. thumbnail-parent-div-open
 
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Plate Thickness Optimization">
+
+.. only:: html
+
+  .. image:: /examples/Optimization/images/thumb/sphx_glr_Plate_Thickness_Optimization_thumb.png
+    :alt:
+
+  :doc:`/examples/Optimization/Plate_Thickness_Optimization`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Plate Thickness Optimization</div>
+    </div>
+
+
 .. thumbnail-parent-div-close
 
 .. raw:: html
@@ -142,6 +233,23 @@ to use PyDyna to parameterize a LS-DYNA problem and compare results.
     <div class="sphx-glr-thumbnails">
 
 .. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Taylor bar example">
+
+.. only:: html
+
+  .. image:: /examples/Taylor_Bar/images/thumb/sphx_glr_plot_taylor_bar_thumb.png
+    :alt:
+
+  :doc:`/examples/Taylor_Bar/plot_taylor_bar`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Taylor bar example</div>
+    </div>
+
 
 .. thumbnail-parent-div-close
 

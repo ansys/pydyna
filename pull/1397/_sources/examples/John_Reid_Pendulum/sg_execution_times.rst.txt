@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.000** total execution time for 0 files **from examples/John_Reid_Pendulum**:
+**00:30.375** total execution time for 1 file **from examples/John_Reid_Pendulum**:
 
 .. container::
 
@@ -32,6 +32,6 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - N/A
-     - N/A
-     - N/A
+   * - :ref:`sphx_glr_examples_John_Reid_Pendulum_plot_john_reid_pendulum.py` (``plot_john_reid_pendulum.py``)
+     - 00:30.375
+     - 0.0

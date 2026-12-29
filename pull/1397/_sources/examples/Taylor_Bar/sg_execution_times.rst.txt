@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.000** total execution time for 0 files **from examples/Taylor_Bar**:
+**02:34.850** total execution time for 1 file **from examples/Taylor_Bar**:
 
 .. container::
 
@@ -32,6 +32,6 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - N/A
-     - N/A
-     - N/A
+   * - :ref:`sphx_glr_examples_Taylor_Bar_plot_taylor_bar.py` (``plot_taylor_bar.py``)
+     - 02:34.850
+     - 0.0

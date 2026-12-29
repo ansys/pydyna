@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.000** total execution time for 0 files **from examples/Buckling_Beer_Can**:
+**02:37.029** total execution time for 1 file **from examples/Buckling_Beer_Can**:
 
 .. container::
 
@@ -32,6 +32,6 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - N/A
-     - N/A
-     - N/A
+   * - :ref:`sphx_glr_examples_Buckling_Beer_Can_plot_beercan.py` (``plot_beercan.py``)
+     - 02:37.029
+     - 0.0

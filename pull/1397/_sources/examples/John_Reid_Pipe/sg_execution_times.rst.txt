@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.000** total execution time for 0 files **from examples/John_Reid_Pipe**:
+**00:31.226** total execution time for 1 file **from examples/John_Reid_Pipe**:
 
 .. container::
 
@@ -32,6 +32,6 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - N/A
-     - N/A
-     - N/A
+   * - :ref:`sphx_glr_examples_John_Reid_Pipe_plot_john_pipe.py` (``plot_john_pipe.py``)
+     - 00:31.226
+     - 0.0

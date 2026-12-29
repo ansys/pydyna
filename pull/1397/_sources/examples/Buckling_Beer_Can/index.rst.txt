@@ -20,9 +20,32 @@ that is expected.
 
 .. thumbnail-parent-div-open
 
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Buckling of beer can example">
+
+.. only:: html
+
+  .. image:: /examples/Buckling_Beer_Can/images/thumb/sphx_glr_plot_beercan_thumb.png
+    :alt:
+
+  :doc:`/examples/Buckling_Beer_Can/plot_beercan`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Buckling of beer can example</div>
+    </div>
+
+
 .. thumbnail-parent-div-close
 
 .. raw:: html
 
     </div>
+
+
+.. toctree::
+   :hidden:
+
+   /examples/Buckling_Beer_Can/plot_beercan
 
