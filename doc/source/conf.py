@@ -193,8 +193,8 @@ if BUILD_EXAMPLES:
                 "gallery_dirs": ["examples"],
                 # Patter to search for examples files
                 "filename_pattern": r"\.py",
-                # Temporary: omit all other examples while validating the tension example.
-                "ignore_pattern": r"^(?!.*plot_tension_test\.py$).*",
+                # Patter to omit some files
+                "ignore_pattern": r"/*_data.py",
                 # Remove the "Download all examples" button from the top level gallery
                 "download_all_examples": False,
                 # Sort gallery examples by file name instead of number of lines (default)
