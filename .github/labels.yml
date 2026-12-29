@@ -59,6 +59,10 @@
   description: Skip documentation runs in CI/CD
   color: 0677ba
 
+- name: 'docs:deploy'
+  description: Deploy the pull request documentation preview
+  color: 0677ba
+
 - name: 'ci:skip'
   description: Skip CI/CD runs
   color: a9a9a9
