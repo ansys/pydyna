@@ -199,9 +199,7 @@ runs:
       run: |
         source .venv/bin/activate
         # Rebuild the Sphinx environment: the cache does not include generated API sources.
-        # Temporary: execute only the tension example while validating it in CI.
-        timeout 7200 xvfb-run uv run --no-sync -- make -C doc html \
-          SPHINXOPTS="-j auto -E -D sphinx_gallery_conf.filename_pattern=plot_tension_test[.]py -D sphinx_gallery_conf.run_stale_examples=True -D sphinx_gallery_conf.abort_on_example_error=True"
+        timeout 7200 xvfb-run uv run --no-sync -- make -C doc html SPHINXOPTS="-j auto -E"
       shell: bash
 
     - name: Upload html documentation
