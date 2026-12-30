@@ -5,31 +5,29 @@
 Linear spring-mass vibration
 ----------------------------
 
-This example runs `Kennedy's linear spring-mass system
+This example recreates `Kennedy's linear spring-mass system
 <https://lsdyna.synopsys.com/example-17/>`_ from the LS-DYNA Knowledge Base.
-The original dataset contains a discrete elastic spring, a point mass, an
-initial spring offset, and a fixed support. PyDyna reads the model parameters
-and launches LS-DYNA; the original keyword input is run without modification.
+It constructs the model with PyDyna keyword objects: a discrete elastic spring,
+a point mass, an initial spring offset, and a fixed support. The model
+parameters and controls match the published dataset.
 
 For mass :math:`m` and spring stiffness :math:`k`, the undamped period is
 :math:`T=2\\pi\\sqrt{m/k}`. We compare this with the time of the first
 displacement extremum in the solver's ``nodout`` results. The source example
 uses a consistent set of units; the resulting period is in its time unit.
 
-This example needs internet access to obtain the original dataset, as well as
-a licensed LS-DYNA installation or a configured PyDyna solver container.
+This example requires a licensed LS-DYNA installation or a configured PyDyna
+solver container.
 """
 
 ###############################################################################
-# Download and inspect the original dataset
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# The original input is downloaded from the knowledge base rather than
-# redistributed here. The script keeps it and the results in a temporary
-# directory, whose location is logged for reuse.
+# Build the model using PyDyna keywords
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Node 1 carries a point mass. Node 2 is fixed, and a discrete spring joins
+# them. A nonzero initial spring offset initiates the vibration.
 
 from contextlib import redirect_stderr, redirect_stdout
-import gzip
-from io import BytesIO, StringIO
+from io import StringIO
 import logging
 import os
 from pathlib import Path
@@ -39,31 +37,45 @@ import tempfile
 
 import matplotlib.pyplot as plt
 import numpy as np
-import requests
+import pandas as pd
 
-from ansys.dyna.core import Deck
+from ansys.dyna.core import Deck, keywords as kwd
 from ansys.dyna.core.run import run_dyna
 
 logger = logging.getLogger(__name__)
-DATA_URL = "https://lsdyna.synopsys.com/wp-content/uploads/dynaexamples/ex_17_spring_elform_0.k.gz"
 INPUT_NAME = "spring_mass.k"
-MAX_DATA_BYTES = 1_000_000
 
 
-def download_input(directory: Path) -> Path:
-    """Download and decompress the original keyword file."""
-    with requests.get(DATA_URL, stream=True, timeout=30) as response:
-        response.raise_for_status()
-        compressed = response.raw.read(MAX_DATA_BYTES + 1)
-    if len(compressed) > MAX_DATA_BYTES:
-        raise ValueError("The compressed input exceeds the expected size")
-    with gzip.GzipFile(fileobj=BytesIO(compressed)) as source:
-        data = source.read(MAX_DATA_BYTES + 1)
-    if len(data) > MAX_DATA_BYTES:
-        raise ValueError("The decompressed input exceeds the expected size")
-    path = directory / INPUT_NAME
-    path.write_bytes(data)
-    return path
+def create_deck() -> Deck:
+    """Build the published spring-mass model as PyDyna keywords."""
+    nodes = kwd.Node()
+    nodes.nodes = pd.DataFrame({"nid": [1, 2], "x": [0.0, 0.0], "y": [0.0, 1.0], "z": [0.0, 0.0]})
+    spring = kwd.ElementDiscrete()
+    spring.elements = pd.DataFrame({"eid": [1], "pid": [1], "n1": [1], "n2": [2], "offset": [1.0]})
+    support = kwd.BoundarySpcNode()
+    support.nodes = pd.DataFrame(
+        {"nid": [2], "dofx": [1], "dofy": [1], "dofz": [1], "dofrx": [1], "dofry": [1], "dofrz": [1]}
+    )
+
+    deck = Deck()
+    deck.title = "Linear spring-mass vibration"
+    deck.extend(
+        [
+            kwd.ControlTermination(endtim=0.15, endmas=0.0),
+            kwd.ControlTimestep(dtinit=1e-4, tssfac=1e-4),
+            kwd.DatabaseNodout(dt=1e-4, binary=1),
+            kwd.DatabaseBinaryD3Plot(dt=1e-3),
+            kwd.DatabaseHistoryNode(id1=1),
+            kwd.Part(heading="Linear elastic spring", pid=1, secid=1, mid=1),
+            kwd.SectionDiscrete(secid=1, dro=0, cdl=0.0, tdl=0.0),
+            kwd.MatSpringElastic(mid=1, k=5.0),
+            spring,
+            kwd.ElementMass(eid=2, nid=1, mass=0.002588),
+            nodes,
+            support,
+        ]
+    )
+    return deck
 
 
 def read_node_displacement(path: Path, node_id: int) -> tuple[np.ndarray, np.ndarray]:
@@ -118,11 +130,10 @@ def plot_model(mass: float, stiffness: float, node_id: int) -> None:
 
 
 def main() -> None:
-    """Run the published model and plot its response."""
+    """Generate the model, run LS-DYNA, and plot its response."""
     directory = Path(tempfile.mkdtemp(prefix="pydyna_spring_mass_")).resolve()
-    input_path = download_input(directory)
-    deck = Deck()
-    deck.import_file(str(input_path))
+    deck = create_deck()
+    deck.export_file(str(directory / INPUT_NAME))
     mass_card = next(deck.get_kwds_by_full_type("ELEMENT", "MASS"))
     spring_card = next(deck.get_kwds_by_full_type("MAT", "SPRING_ELASTIC"))
     mass = mass_card.mass
