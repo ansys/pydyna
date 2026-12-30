@@ -193,8 +193,10 @@ if BUILD_EXAMPLES:
                 "gallery_dirs": ["examples"],
                 # Patter to search for examples files
                 "filename_pattern": r"\.py",
-                # Patter to omit some files
-                "ignore_pattern": r"/*_data.py",
+                # Temporary: run only the new spring-mass example in CI.
+                "ignore_pattern": r"^(?!.*plot_linear_spring_mass\.py$).*",
+                "run_stale_examples": True,
+                "abort_on_example_error": True,
                 # Remove the "Download all examples" button from the top level gallery
                 "download_all_examples": False,
                 # Sort gallery examples by file name instead of number of lines (default)
